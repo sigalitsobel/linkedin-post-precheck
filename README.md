@@ -4,7 +4,7 @@ A Claude skill that reviews a finished LinkedIn post against five checks before 
 
 **Recommended use:** as the last step, once the post is finished and right before you publish it.
 
-Based on the methodology of **Hanita Yudovski**. Built by **Sigalit Sobel Savion** ([sigalitsobel.com](https://sigalitsobel.com)).
+Based on the methodology of **Hanita Yudovski** ([octaloom.com](https://www.octaloom.com/)). Built by **Sigalit Sobel Savion** ([sigalitsobel.com](https://sigalitsobel.com)).
 
 <div dir="rtl">
 
